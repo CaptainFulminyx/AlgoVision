@@ -6,5 +6,5 @@ body {
 }
 
 #app {
-    @apply bg-green-500 min-h-screen;
+    @apply bg-cyan-500 min-h-screen;
 }
